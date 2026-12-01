@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="44" viewBox="0 0 151 44" role="img" aria-label="Portfolio">
+  <rect x="1" y="1" width="149" height="42" rx="12" fill="#FF5A26" stroke="#FF5A26" stroke-width="1.2"/>
+  <g transform="translate(15, 13) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2L2 7l10 5 10-5-10-5z M2 17l10 5 10-5 M2 12l10 5 10-5"/>
+  </g>
+  <text x="41" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Portfolio</text>
+  <path d="M 128 25.5 L 137 16.5 M 131 16.5 H 137 V 22.5" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="133" cy="11" r="2.8" fill="#FFFFFF" opacity="0.9">
+          <animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+</svg>

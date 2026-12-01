@@ -1,0 +1,30 @@
+name: Update 3D Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Generate 3D isometric telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Dissu33
+        run: node scripts/generate_telemetry.mjs
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
+          git diff --staged --quiet || git commit -m "chore: refresh 3D telemetry skyline"
+          git push

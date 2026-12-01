@@ -1,77 +1,174 @@
-<a href="https://dissu33.github.io/Dissu33/desk/">
+<p align="center">
+  <a href="https://deepak-chauhan-portfolio-flax.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/hero-mobile-dark.webp">
+      <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/hero-mobile-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/hero-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/hero-light.webp">
+      <img src="./assets/hero-dark.webp" width="100%" alt="Deepak Chauhan (@Dissu33) — Full-Stack Systems Engineer in Chandigarh, India. Real-time React & Next.js interfaces, AI pipelines, and Redis/BullMQ backends.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://deepak-chauhan-portfolio-flax.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-portfolio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-portfolio-light.svg">
+      <img src="./assets/pill-portfolio-dark.svg" height="44" alt="Portfolio">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/deepakchauhan-dc/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-linkedin-light.svg">
+      <img src="./assets/pill-linkedin-dark.svg" height="44" alt="LinkedIn">
+    </picture>
+  </a>
+  <a href="mailto:ideepakchauhann9@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-email-light.svg">
+      <img src="./assets/pill-email-dark.svg" height="44" alt="Email ideepakchauhann9@gmail.com">
+    </picture>
+  </a>
+  <a href="https://deepak-chauhan-portfolio-flax.vercel.app/deepak-chauhan-resume.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-resume-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/pill-resume-light.svg">
+      <img src="./assets/pill-resume-dark.svg" height="44" alt="Download Resume PDF">
+    </picture>
+  </a>
+</p>
+
+## 01 · Selected Systems
+
+<p>
+  <a href="https://github.com/Dissu33/TARS-Assignment">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-tars-mobile-dark.webp">
+      <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-tars-mobile-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-tars-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-tars-light.webp">
+      <img src="./assets/showcase-tars-dark.webp" width="100%" alt="Tars Chat — Real-time direct and group messaging on Next.js, TypeScript, Convex, and Clerk.">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://deepak-chauhan-portfolio-flax.vercel.app/projects/dealzone">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-deelzone-mobile-dark.webp">
+      <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-deelzone-mobile-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-deelzone-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-deelzone-light.webp">
+      <img src="./assets/showcase-deelzone-dark.webp" width="100%" alt="DeelZone — Two-party settlement negotiation platform with role isolation and admin oversight.">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://deepak-chauhan-portfolio-flax.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-portfolio-mobile-dark.webp">
+      <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-portfolio-mobile-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-portfolio-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-portfolio-light.webp">
+      <img src="./assets/showcase-portfolio-dark.webp" width="100%" alt="3D Atelier Portfolio — Next.js, TypeScript, and Three.js interactive spatial sculpture with multi-theme engine.">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://style-nest-ten.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-stylenest-mobile-dark.webp">
+      <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-stylenest-mobile-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-stylenest-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/showcase-stylenest-light.webp">
+      <img src="./assets/showcase-stylenest-dark.webp" width="100%" alt="StyleNest — Glassmorphic beauty service and stylist booking workflow.">
+    </picture>
+  </a>
+</p>
+
+<p>
   <picture>
-    <source media="(max-width: 680px), (min-width: 768px) and (max-width: 1023px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/signal-mobile.webp">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/signal-intro.webp">
-    <img src="./assets/signal-cover.webp" width="100%" alt="Deepak Chauhan, full-stack developer in Chandigarh. Open Signal Desk to rotate the custom 3D oscilloscope.">
+    <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/workbench-mobile-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/workbench-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/workbench-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/workbench-light.svg">
+    <img src="./assets/workbench-dark.svg" width="100%" alt="Additional workbench builds: DoubleShot Coffee, UFit Fitness, and EventHub.">
   </picture>
-</a>
+</p>
 
-**[Open the interactive Signal Desk](https://dissu33.github.io/Dissu33/desk/)** &nbsp;·&nbsp; [Explore my work](#selected-work) &nbsp;·&nbsp; [Email me](mailto:ideepakchauhann9@gmail.com)
+<p align="center">
+  <a href="https://github.com/Dissu33/doubleshot">DoubleShot Coffee ↗</a> &middot;
+  <a href="https://github.com/Dissu33/UFIT_">UFit Fitness ↗</a> &middot;
+  <a href="https://github.com/Dissu33/EventHub">EventHub ↗</a> &middot;
+  <a href="https://deel-zone.vercel.app/">DeelZone Live ↗</a> &middot;
+  <a href="https://dissu33.github.io/Dissu33/desk/">Signal Desk 3D ↗</a>
+</p>
 
-I’m **Deepak Chauhan**, a full-stack developer at **Kindlebit IT Solutions** in Mohali. I build React interfaces, Node.js APIs, and the jobs that connect them. I care about the small details you notice when they go wrong, like losing your place in a chat when a new message arrives.
+## 02 · System Architecture
 
-## Selected work
-
-<a href="https://style-nest-ten.vercel.app/">
+<p>
   <picture>
-    <source media="(max-width: 680px), (min-width: 768px) and (max-width: 1023px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/desk/media/style.webp">
-    <img src="./assets/exhibit-style.webp" width="100%" alt="StyleNest beauty booking demo. Preview of its real service discovery interface.">
+    <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/system-rig-mobile-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/system-rig-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/system-rig-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/system-rig-light.svg">
+    <img src="./assets/system-rig-dark.svg" width="100%" alt="3-tier isometric system architecture: Surface & Spatial (React, Next.js, TypeScript, Tailwind CSS, Three.js), Intelligence, Auth & Queues (Node.js, Express, OpenAI, Anthropic, Redis, BullMQ, OAuth 2.0), and Persistence, Media & Cloud (PostgreSQL, Supabase, MongoDB, MySQL, AWS EC2, Cloudinary).">
   </picture>
-</a>
-
-**StyleNest** · I built a beauty booking demo where you can discover a service, choose a professional, and manage an appointment. Bookings persist in your browser.
-
-React · React Router · CSS · Framer Motion · Lenis
-[Try the demo](https://style-nest-ten.vercel.app/) &nbsp;·&nbsp; [Read the source](https://github.com/Dissu33/Style-nest)
-
-<a href="https://deel-zone.vercel.app/">
-  <picture>
-    <source media="(max-width: 680px), (min-width: 768px) and (max-width: 1023px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/desk/media/deal.webp">
-    <img src="./assets/exhibit-deal.webp" width="100%" alt="DeelZone deal management platform. Preview of its public negotiation-session entry screen.">
-  </picture>
-</a>
-
-**DeelZone** · I worked on the role-based interface for a negotiation workflow. Paying and receiving parties can start or join a session, and administrators can monitor deals.
-
-Next.js · React · TypeScript · Tailwind CSS · Framer Motion
-[Explore DeelZone](https://deel-zone.vercel.app/) &nbsp;·&nbsp; [Read the case study](https://deepak-chauhan-portfolio-flax.vercel.app/projects/dealzone)
-
-## My stack
-
-<a href="https://dissu33.github.io/Dissu33/desk/#stack">
-  <picture>
-    <source media="(max-width: 680px), (min-width: 768px) and (max-width: 1023px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/channels-mobile.svg">
-    <img src="./assets/channels.svg" width="100%" alt="Interface: React, Next.js, TypeScript, Tailwind CSS. Systems: Node.js, Express, Redis, BullMQ. Data: PostgreSQL, MySQL, MongoDB, Supabase. Explore the interactive stack.">
-  </picture>
-</a>
+</p>
 
 <details>
-<summary><strong>Inside a real integration</strong></summary>
+  <summary>Inspect stack specification</summary>
 
-At Kindlebit, I’ve integrated OpenAI and Anthropic for call analysis, used BullMQ and Redis for background jobs, and connected Google and Outlook calendars over OAuth for two-way event sync. A calendar update and a long-running call analysis have different timing requirements. That distinction shapes which work belongs in the request and which belongs in a queue.
+| Layer | Technologies | Production Focus |
+| :--- | :--- | :--- |
+| **01 · Surface & Spatial** | React, Next.js, TypeScript, Tailwind CSS, Three.js | Accessible SSR/CSR interfaces, resilient scroll/state sync, spatial 3D scenes |
+| **02 · Intelligence, Auth & Queues** | Node.js, Express, OpenAI, Anthropic, Redis, BullMQ, OAuth 2.0 | Call transcription/analysis, async background jobs, rate limiting, 2-way Google & Outlook sync |
+| **03 · Persistence, Media & Cloud** | PostgreSQL, Supabase, MongoDB, MySQL, AWS EC2, Cloudinary | Relational modeling, document stores, CDN media pipelines, production deployment |
 
 </details>
 
-## Experience
+## 03 · Production Track Record
 
-| When | Where | What I built |
-| --- | --- | --- |
-| Jun 2026 – present | **Kindlebit IT Solutions** · Full Stack Developer | AI call analysis, background jobs, calendar sync, and mailbox integrations. |
-| Jul 2025 – May 2026 | **TechboySolutions** · Full Stack Developer | REST APIs, role-based access, SMS verification, and frontend and backend deployments. |
-| Jan – Jul 2025 | **Solitaire Infosys** · Full Stack Developer Intern | Reusable React components, WhatsApp order alerts, and a Cloudinary-backed admin dashboard. |
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/experience-mobile-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/experience-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/experience-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/experience-light.svg">
+    <img src="./assets/experience-dark.svg" width="100%" alt="Experience timeline: Kindlebit IT Solutions (Current), TechboySolutions (2025-2026), and Solitaire Infosys (2025).">
+  </picture>
+</p>
 
-B.Tech in Computer Science and Engineering · Chandigarh Engineering College, Landran · 2025
+<details>
+  <summary>Role highlights &amp; engineering scope</summary>
 
-## Get in touch
+- **Kindlebit IT Solutions — Full Stack Developer, Mohali** *(Jun 2026 – Present)*: Integrated OpenAI and Anthropic models for call analysis and transcription; built Redis/BullMQ async workers for call logging, lead discovery, and API rate limiting; implemented Google & Outlook OAuth calendar sync and Gmail/Outlook mailbox logging.
+- **TechboySolutions — Full Stack Developer** *(Jul 2025 – May 2026)*: Built Node.js and Express MVC REST APIs with JWT authentication, RBAC, rate-limited Twilio SMS OTP flows, and Render/Vercel production deployments.
+- **Solitaire Infosys — Full Stack Developer Intern** *(Jan 2025 – Jul 2025)*: Built reusable React component libraries, WhatsApp Business API order alerts, and Cloudinary-backed admin dashboards.
 
-Have an interface, an API, or an integration you want to talk through? Email me at **[ideepakchauhann9@gmail.com](mailto:ideepakchauhann9@gmail.com)**.
+</details>
 
-[Portfolio](https://deepak-chauhan-portfolio-flax.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/deepakchauhan-dc/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/noturdc/)
+## 04 · Live Telemetry
 
-## Contributions
+<p>
+  <a href="https://github.com/Dissu33?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/telemetry-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/telemetry-light.svg">
+      <img src="./assets/telemetry-dark.svg" width="100%" alt="3D isometric GitHub activity skyline and live repository telemetry for Dissu33.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/Dissu33?tab=overview#js-contribution-activity">
-  <img src="https://ghchart.rshah.org/b74b25/Dissu33" width="100%" alt="Deepak Chauhan’s GitHub contribution calendar for the past year.">
-</a>
-
-[View contribution history](https://github.com/Dissu33?tab=overview#js-contribution-activity) &nbsp;·&nbsp; [Explore public repositories](https://github.com/Dissu33?tab=repositories) &nbsp;·&nbsp; [Live developer activity](https://dissu33.github.io/Dissu33/desk/#activity)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/colophon-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dissu33/Dissu33/main/assets/colophon-light.svg">
+    <img src="./assets/colophon-dark.svg" width="100%" alt="dc. — Design Minded, Engineering Driven, Chandigarh, India.">
+  </picture>
+</p>
