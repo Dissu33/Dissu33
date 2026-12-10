@@ -365,6 +365,7 @@
   <polygon points="565.7,316.1 571.07,319.2 571.07,323.4 565.7,320.3" fill="#DBD5C9" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="576.44,316.1 571.07,319.2 571.07,323.4 576.44,320.3" fill="#CCC5B7" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="571.07,313 576.44,316.1 571.07,319.2 565.7,316.1" fill="#ECE7DD" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/>
   <polygon points="558.6,320.2 563.97,323.3 563.97,327.5 558.6,324.4" fill="#DBD5C9" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="569.34,320.2 563.97,323.3 563.97,327.5 569.34,324.4" fill="#CCC5B7" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="563.97,317.1 569.34,320.2 563.97,323.3 558.6,320.2" fill="#ECE7DD" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/>
   <polygon points="551.5,324.3 556.87,327.4 556.87,331.6 551.5,328.5" fill="#DBD5C9" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="562.24,324.3 556.87,327.4 556.87,331.6 562.24,328.5" fill="#CCC5B7" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="556.87,321.2 562.24,324.3 556.87,327.4 551.5,324.3" fill="#ECE7DD" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/>
+  <polygon points="544.4,328.4 549.77,331.5 549.77,335.7 544.4,332.6" fill="#DBD5C9" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="555.14,328.4 549.77,331.5 549.77,335.7 555.14,332.6" fill="#CCC5B7" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/><polygon points="549.77,325.3 555.14,328.4 549.77,331.5 544.4,328.4" fill="#ECE7DD" stroke="#D5CEC0" stroke-width="0.65" stroke-linejoin="round"/>
 
   <line x1="842" y1="36" x2="842" y2="332" stroke="#DBD5C9" stroke-width="1"/>
   <rect x="874" y="38" width="352" height="86" rx="14" fill="#FFFFFF" stroke="#DBD5C9" stroke-width="1.2"/>
@@ -389,5 +390,5 @@
 
   <text x="38" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#848D97">LOW</text>
   <rect x="72" y="336" width="11" height="11" rx="2.5" fill="#ECE7DD" stroke="#D5CEC0" stroke-width="0.8"/><rect x="88" y="336" width="11" height="11" rx="2.5" fill="#F5BCA6" stroke="#E6A38A" stroke-width="0.8"/><rect x="104" y="336" width="11" height="11" rx="2.5" fill="#EE8D66" stroke="#DC754D" stroke-width="0.8"/><rect x="120" y="336" width="11" height="11" rx="2.5" fill="#E56232" stroke="#CC5226" stroke-width="0.8"/><rect x="136" y="336" width="11" height="11" rx="2.5" fill="#CC3B0B" stroke="#EB5828" stroke-width="0.8"/>
-  <text x="160" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#848D97">PEAK  ·  SYNCED 2026-12-09</text>
+  <text x="160" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#848D97">PEAK  ·  SYNCED 2026-12-10</text>
 </svg>
